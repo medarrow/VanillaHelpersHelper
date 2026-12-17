@@ -12,13 +12,13 @@ Open it with `/vhh`.
 | Correct skin, hair and heads after a race morph, and `/vhh look` (optional) | [TrueMorph](https://github.com/medarrow/TrueMorph) `TrueMorph.dll` |
 | True Orb noticing the Orb wearing off when another morph is saved (optional) | [SuperWoW](https://github.com/balakethelock/SuperWoW) (spell IDs from `UnitBuff`) |
 
-Without TrueMorph, a race morph keeps your real race's skin, face and hair numbers. The new race may not have those, so the morph can come out with white skin, no hair, or no head on goblins.
+Without [TrueMorph](https://github.com/medarrow/TrueMorph), a race morph keeps your real race's skin, face and hair numbers. The new race may not have those, so the morph can come out with wrong skin, no hair, or no head on goblins.
 
 The addon is plain Lua 5.0 and runs on the stock 1.12 API apart from the DLL functions above. It doesn't need ClassicAPI.
 
 ## Installation
 
-1. Install VanillaHelpers (and TrueMorph if you want it): put the DLL next to `WoW.exe`, add it to `dlls.txt`, and restart the game.
+1. Install VanillaHelpers (and [TrueMorph](https://github.com/medarrow/TrueMorph/releases/latest) if you want it): put the DLL next to `WoW.exe`, add it to `dlls.txt`, and restart the game.
 2. Copy the `VanillaHelpersHelper` folder into `Interface\AddOns\`. The result should be `Interface\AddOns\VanillaHelpersHelper\VanillaHelpersHelper.toc`.
 3. Restart the game, or log out to the character screen, so the client sees the new addon folder.
 
@@ -54,7 +54,7 @@ An optional unit token at the end picks who to morph; the default is `player`.
 | `/vhh display <id\|native\|reset> [unit]` | `native` is your own form, with no illusion or transformation. |
 | `/vhh mount <id\|reset> [unit]` | Mount display ID. |
 | `/vhh item <slot> <itemID\|link\|hide\|reset> [unit]` | Slot is 1-19 or a name: head, shoulder, chest, mainhand, and so on. |
-| `/vhh look [skin face hairstyle haircolor facialhair] [unit]` | With TrueMorph: an exact look after a race morph. `-` keeps that value, no numbers clears the look, `?` lists how many of each the race has. |
+| `/vhh look [skin face hairstyle haircolor facialhair] [unit]` | With [TrueMorph](https://github.com/medarrow/TrueMorph): an exact look after a race morph. `-` keeps that value, no numbers clears the look, `?` lists how many of each the race has. |
 | `/vhh reset [unit]` | Display, mount, items and look. |
 | `/vhh info [unit]` | Display, native and mount display IDs. |
 | `/vhh keep on\|off` | Put your morph back after a relog or `/reload`. |

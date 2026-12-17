@@ -1,0 +1,15 @@
+## Interface: 11200
+## Title: VanillaHelpersHelper
+## Notes: GUI and slash commands for VanillaHelpers.dll: race morphs, display/mount/item morphs, a true Orb of Deception, remaps, blips and files. /vhh
+## Author: medarrow
+## Version: 1.0.0
+## SavedVariablesPerCharacter: VHH_Char
+## X-Requires: VanillaHelpers.dll (https://github.com/isfir/VanillaHelpers)
+## X-Optional: TrueMorph.dll (https://github.com/medarrow/TrueMorph), SuperWoW
+## X-Website: https://github.com/medarrow/VanillaHelpersHelper
+## X-License: MIT
+
+Data.lua
+Core.lua
+Slash.lua
+GUI.lua
